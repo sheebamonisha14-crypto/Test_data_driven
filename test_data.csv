@@ -1,0 +1,6 @@
+username,password,expected_result
+student@practice.com,Password123,Success
+user@example.com,wrongpass,Fail
+invalid@invalid.com,invalidpass,Fail
+testuser@test.com,pass123,Success
+admin@admin.com,admin123,Fail
